@@ -1,0 +1,11 @@
+# Ignore everything
+*
+
+# Except Python files
+!*.py
+
+# Except text files
+!*.txt
+
+# Keep the .gitignore itself
+!.gitignore

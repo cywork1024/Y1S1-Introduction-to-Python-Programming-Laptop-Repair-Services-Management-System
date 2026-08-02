@@ -1,0 +1,4 @@
+waqas,waqas123,admin
+jeff,jeff1234,reception
+armain,armain123,technician
+wangxin,wangxin123,customer
